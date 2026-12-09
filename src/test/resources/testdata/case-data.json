@@ -1,0 +1,7 @@
+{
+  "customerId": 5001,
+  "title": "Network Issue",
+  "description": "Internet connection is unavailable",
+  "status": "Open",
+  "priority": "High"
+}
