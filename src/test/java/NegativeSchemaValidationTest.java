@@ -3,6 +3,7 @@ import org.testng.annotations.Test;
 
 import static io.restassured.RestAssured.*;
 import static io.restassured.module.jsv.JsonSchemaValidator.*;
+import static org.hamcrest.Matchers.not;
 
 public class NegativeSchemaValidationTest {
 
@@ -16,8 +17,8 @@ public class NegativeSchemaValidationTest {
                 .then()
                 .log().all()
                 .statusCode(200)
-                .body(matchesJsonSchemaInClasspath(
+                .body(not(matchesJsonSchemaInClasspath(
                         "schemas/user-negative-schema.json"
-                ));
+                )));
     }
 }
