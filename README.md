@@ -1,1 +1,1 @@
-Testing Jenkins automatic trigger
+Testing Jenkins automatic trigger will start now
